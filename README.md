@@ -20,7 +20,7 @@ Scan this to open it on your phone:
 
 ## Two ways to do AR
 
-![With a marker, and without one](docs/two-ways.svg)
+![With a marker, or on the floor without one](docs/how.jpg)
 
 A marker is the reliable choice for posters, packaging and classrooms, because it works on ordinary phones. Placing without a marker feels more natural, and suits furniture and products, but the phone must support it.
 
