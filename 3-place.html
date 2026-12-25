@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3. Place it in your room</title>
+<script type="module" src="https://cdn.jsdelivr.net/npm/@google/model-viewer@4.0.0/dist/model-viewer.min.js"></script>
+<style>
+  body { margin: 0; }
+  model-viewer { width: 100vw; height: 100vh; height: 100dvh; background: #f3f0ea; }
+  button { position: absolute; left: 50%; bottom: 32px; transform: translateX(-50%); padding: 14px 24px;
+           border: 0; border-radius: 8px; background: #111; color: #fff; font: 600 17px system-ui, sans-serif; }
+</style>
+</head>
+<body>
+<!-- Change src to your own .glb file. Its size in metres is its size in the room. -->
+<model-viewer src="stool.glb" alt="An orange stool"
+              ar ar-modes="webxr scene-viewer quick-look" ar-scale="fixed"
+              camera-controls auto-rotate shadow-intensity="1">
+  <button slot="ar-button">Place it in my room</button>
+</model-viewer>
+</body>
+</html>

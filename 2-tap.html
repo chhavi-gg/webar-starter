@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2. React to a tap</title>
+<script src="https://cdn.jsdelivr.net/npm/aframe@1.6.0/dist/aframe-master.min.js"></script>
+<script src="https://cdn.jsdelivr.net/gh/AR-js-org/AR.js@3.4.7/aframe/build/aframe-ar.js"></script>
+<script>
+  const COLORS = ['#ff6b00', '#0a66c2', '#2b8a3e', '#c2255c'];
+
+  AFRAME.registerComponent('tap-to-change', {
+    init() {
+      let taps = 0;
+      this.el.addEventListener('click', () => {
+        taps += 1;
+        this.el.setAttribute('color', COLORS[taps % COLORS.length]);
+        document.getElementById('count').textContent = `Taps: ${taps}`;
+      });
+    }
+  });
+</script>
+<style>
+  body { margin: 0; overflow: hidden; }
+  #count { position: fixed; z-index: 10; left: 16px; bottom: 16px; padding: 8px 14px;
+           background: #000c; color: #fff; font: 18px system-ui, sans-serif; border-radius: 6px; }
+</style>
+</head>
+<body>
+<div id="count">Taps: 0</div>
+<!-- cursor + raycaster turn a screen tap into a click on the 3D object it hits. -->
+<a-scene embedded
+         arjs="sourceType: webcam; debugUIEnabled: false;"
+         xr-mode-ui="enabled: false"
+         renderer="alpha: true"
+         cursor="rayOrigin: mouse"
+         raycaster="objects: .tappable">
+  <a-marker preset="hiro">
+    <a-box class="tappable" tap-to-change position="0 0.3 0" scale="0.6 0.6 0.6" color="#ff6b00"></a-box>
+  </a-marker>
+  <a-entity camera></a-entity>
+</a-scene>
+</body>
+</html>
