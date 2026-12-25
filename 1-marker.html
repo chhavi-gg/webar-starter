@@ -2,13 +2,20 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta name="description" content="Show a 3D object on a printed marker, in a phone browser.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>1. Object on a marker</title>
 <script src="https://cdn.jsdelivr.net/npm/aframe@1.6.0/dist/aframe-master.min.js"></script>
 <script src="https://cdn.jsdelivr.net/gh/AR-js-org/AR.js@3.4.7/aframe/build/aframe-ar.js"></script>
-<style>body { margin: 0; overflow: hidden; }</style>
+<style>
+  body { margin: 0; overflow: hidden; }
+  #hint { position: fixed; z-index: 10; left: 50%; bottom: 24px; transform: translateX(-50%); width: max-content; max-width: calc(100vw - 32px);
+          padding: 12px 18px; background: #000c; color: #fff; font: 17px/1.4 system-ui, sans-serif; border-radius: 10px; }
+  #hint a { color: #ffb703; }
+</style>
 </head>
 <body>
+<div id="hint" role="status">Point your camera at the <a href="marker.png">marker</a>.</div>
 <a-scene embedded
          arjs="sourceType: webcam; debugUIEnabled: false;"
          xr-mode-ui="enabled: false"
@@ -20,5 +27,13 @@
   </a-marker>
   <a-entity camera></a-entity>
 </a-scene>
+<script>
+  const hint = document.getElementById('hint'), start = hint.innerHTML;
+  const marker = document.querySelector('a-marker');
+  marker.addEventListener('markerFound', () => { hint.textContent = 'Marker found. Move around it.'; });
+  marker.addEventListener('markerLost', () => { hint.innerHTML = start; });
+  // AR.js sends this when the camera is blocked or missing.
+  window.addEventListener('camera-error', () => { hint.textContent = 'The camera did not start. Allow it in your browser settings, then reload.'; });
+</script>
 </body>
 </html>

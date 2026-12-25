@@ -4,13 +4,19 @@ Three small augmented reality examples that run in a phone browser. Plain HTML, 
 
 **[Open the live demo](https://chhavi-gg.github.io/webar-starter/)** on your phone.
 
-![An orange stool, ready to be placed in a room](docs/place.jpg)
+<table>
+  <tr>
+    <td width="33%" valign="top"><img src="docs/marker.jpg" alt="An orange box standing on a printed marker" /><br /><b><a href="1-marker.html">1. Marker</a></b><br />Attach a 3D object to a printed marker with AR.js</td>
+    <td width="33%" valign="top"><img src="docs/tap.jpg" alt="The box has turned pink after three taps" /><br /><b><a href="2-tap.html">2. Tap</a></b><br />Make that object react when someone taps it</td>
+    <td width="33%" valign="top"><img src="docs/place.jpg" alt="An orange stool" /><br /><b><a href="3-place.html">3. Place</a></b><br />Put a real-size object in a room, without a marker</td>
+  </tr>
+</table>
 
-| Example | What you learn |
-| --- | --- |
-| [1-marker.html](1-marker.html) | Attach a 3D object to a printed marker with AR.js |
-| [2-tap.html](2-tap.html) | Make that object react when someone taps it |
-| [3-place.html](3-place.html) | Place a real-size object in a room without a marker |
+Pictures 1 and 2 were made with a drawn table instead of a real camera.
+
+Scan this to open it on your phone:
+
+<img src="docs/qr.svg" alt="QR code for the live demo" width="150" />
 
 ## Two ways to do AR
 
@@ -46,7 +52,7 @@ Open `http://localhost:8000`. Browsers allow the camera only on `localhost` or `
 
 | Problem | Try |
 | --- | --- |
-| Black or blank screen | Check camera permission, and that the address starts with `https` |
+| "The camera did not start" | Allow the camera in your browser settings, and check that the address starts with `https` |
 | Nothing appears on the marker | Add more light, avoid screen glare, keep the whole black frame in view |
 | The object shakes | Hold the phone closer, or print the marker larger |
 | No "Place it in my room" button | That phone or browser does not support it. Try Chrome on Android or Safari on iPhone |
