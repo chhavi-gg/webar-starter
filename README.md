@@ -4,6 +4,14 @@ Three small augmented reality examples that run in a phone browser. Plain HTML, 
 
 **[Open the live demo](https://chhavi-gg.github.io/webar-starter/)** on your phone.
 
+| Before you start | |
+| --- | --- |
+| **Who it's for** | Beginners who want to see their own AR on a phone today |
+| **Know first** | A little HTML |
+| **Why it matters** | No app to install means people really try it. A poster or a business card can open it |
+| **At the end** | A web page that puts a 3D object on a marker or on your floor |
+| **Time and cost** | About 1 hour, free |
+
 <table>
   <tr>
     <td width="33%" valign="top"><img src="docs/marker.jpg" alt="An orange box standing on a printed marker" /><br /><b><a href="1-marker.html">1. Marker</a></b><br />Attach a 3D object to a printed marker with AR.js</td>
@@ -17,6 +25,20 @@ Pictures 1 and 2 were made with a drawn table instead of a real camera.
 Scan this to open it on your phone:
 
 <img src="docs/qr.svg" alt="QR code for the live demo" width="150" />
+
+## Three ideas to try
+
+- **Easy:** Change the shape and the colours.
+- **Medium:** Replace the stool with your own 3D model, at its real size.
+- **Harder:** Make an AR business card or poster, print it, and watch five people use it.
+
+## Where this is used at work
+
+Small brands, events and museums ask for phone AR that opens from a link or a QR code.
+
+## Next step
+
+See what a finished one looks like in [AR Furniture Configurator](https://github.com/chhavi-gg/ar-furniture-configurator), or go on with [the AR/VR path](https://github.com/chhavi-gg/xr-developer-roadmap).
 
 ## Two ways to do AR
 
